@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: 'Kumbh Sans', sans-serif;
+    background-color: #121212;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    color: #1DB954;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    padding: 2rem 1rem;
+    background-color: #181818;
+    border-bottom: 1px solid #282828;
+
+    display: flex;            
+    justify-content: space-between; 
+    align-items: center;      
+}
+
+
+header h1 {
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    color: #1DB954; /* Cor inspirada no Spotify, comum em projetos Alura */
+}
+
+header div {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: nowrap;   
+}
+
+
+header input {
+    padding: 0.8rem 1rem;
+    border-radius: 25px;
+    border: 1px solid #535353;
+    background-color: #282828;
+    color: #FFFFFF;
+    width: 300px;          /* largura fixa */
+    flex-shrink: 0;        /* impede de encolher */
+    font-size: 1rem;
+}
+
+
+header input::placeholder {
+    color: #b3b3b3;
+}
+
+header input:focus {
+    outline: none;
+    border-color: #1DB954;
+}
+
+header button {
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    border: none;
+    background-color: #1DB954;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+header button:hover {
+    background-color: #1ed760;
+}
+
+main {
+    flex-grow: 1;
+    padding: 2rem 1rem;
+}
+
+main section {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    /* Cria colunas responsivas para os cards de filmes */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: #181818;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #282828;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 380px; /* Altura fixa para manter a consistência */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+.card h2, .card .sinopse, .card .ano, .card a {
+    padding: 0 1rem; /* Adiciona espaçamento lateral */
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    margin: 1rem 0 0.5rem;
+}
+
+.card a {
+    margin: auto 0 1rem; /* Empurra o link para o final do card */
+    padding-top: 1rem;
+}
+
+footer {
+    padding: 2rem 1rem;
+    background-color: #181818;
+    border-top: 1px solid #282828;
+    margin-top: auto;
+}
+
+footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+footer li a {
+    font-size: 1rem;
+    font-weight: 700;
+}

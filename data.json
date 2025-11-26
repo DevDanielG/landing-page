@@ -1,0 +1,345 @@
+[
+  {
+    "titulo": "Um Sonho de Liberdade",
+    "sinopse": "Dois homens presos se unem para sobreviver, encontrando consolo e eventual redenção através de atos de decência comum.",
+    "ano": "1994",
+    "link": "https://www.imdb.com/title/tt0111161/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDE3ODcxYzMtY2YzZC00NmNlLWJiNDMtZDViZWM2MzIxZDYwXkEyXkFqcGdeQXVyNjAwNDUxODI@._V1_FMjpg_UX1000_.jpg"
+  },
+  {
+    "titulo": "O Poderoso Chefão",
+    "sinopse": "O patriarca de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante.",
+    "ano": "1972",
+    "link": "https://www.imdb.com/title/tt0068646/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "Batman: O Cavaleiro das Trevas",
+    "sinopse": "Quando a ameaça conhecida como Coringa emerge, Batman deve aceitar um dos maiores testes psicológicos e físicos de sua capacidade de lutar contra a injustiça.",
+    "ano": "2008",
+    "link": "https://www.imdb.com/title/tt0468569/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg"
+  },
+  {
+    "titulo": "Forrest Gump: O Contador de Histórias",
+    "sinopse": "As presidências de Kennedy e Johnson, o Vietnã, Watergate e outros eventos históricos se desenrolam pelos olhos de um homem do Alabama com um QI de 75.",
+    "ano": "1994",
+    "link": "https://www.imdb.com/title/tt0109830/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yzg1LWJhNzYtMmZiYmEyNmU1NjMzXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg"
+  },
+  {
+    "titulo": "Clube da Luta",
+    "sinopse": "Um trabalhador de escritório insone e um fabricante de sabão formam um clube de luta clandestino que evolui para algo muito, muito maior.",
+    "ano": "1999",
+    "link": "https://www.imdb.com/title/tt0137523/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDIzNDU0YzEtYzE5Ni00ZjlkLTk5ZjgtNjM3NWE4YzA3Nzk3XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_.jpg"
+  },
+  {
+    "titulo": "A Origem",
+    "sinopse": "Um ladrão que rouba segredos corporativos através do uso da tecnologia de compartilhamento de sonhos recebe a tarefa inversa de plantar uma ideia na mente de um CEO.",
+    "ano": "2010",
+    "link": "https://www.imdb.com/title/tt1375666/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg"
+  },
+  {
+    "titulo": "Matrix",
+    "sinopse": "Um hacker de computador aprende com rebeldes misteriosos sobre a verdadeira natureza de sua realidade e seu papel na guerra contra seus controladores.",
+    "ano": "1999",
+    "link": "https://www.imdb.com/title/tt0133093/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "Os Bons Companheiros",
+    "sinopse": "A história de Henry Hill e sua vida na máfia, cobrindo seu relacionamento com sua esposa Karen Hill e seus parceiros da máfia Jimmy Conway e Tommy DeVito.",
+    "ano": "1990",
+    "link": "https://www.imdb.com/title/tt0099685/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDgtN2RjYy00YzM1LWI4ZmQtMjIwYjFjNmI3ZGEwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+    "sinopse": "Um humilde Hobbit da Comarca e oito companheiros partem em uma jornada para destruir o poderoso Um Anel e salvar a Terra-média do Lorde das Trevas Sauron.",
+    "ano": "2001",
+    "link": "https://www.imdb.com/title/tt0120737/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_.jpg"
+  },
+  {
+    "titulo": "Star Wars: Episódio V - O Império Contra-Ataca",
+    "sinopse": "Depois que os Rebeldes são brutalmente dominados pelo Império em seu recém-estabelecido esconderijo, Luke Skywalker começa a treinar Jedi com o Mestre Yoda.",
+    "ano": "1980",
+    "link": "https://www.imdb.com/title/tt0080684/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYmU1NDRjNDgtMzhiMi00NjZmLTg5NGItZDNiZjU5NTU4OTE0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "O Silêncio dos Inocentes",
+    "sinopse": "Uma jovem cadete do FBI deve ter a ajuda de um assassino canibal manipulador e encarcerado para ajudar a capturar outro assassino em série.",
+    "ano": "1991",
+    "link": "https://www.imdb.com/title/tt0102926/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNjNhZTk0ZmEtNjJhMi00YzFlLWE1MmEtYzM1M2ZmMGMwMTU4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "O Resgate do Soldado Ryan",
+    "sinopse": "Após o desembarque na Normandia, um grupo de soldados americanos vai atrás das linhas inimigas para resgatar um paraquedista cujos irmãos foram mortos em ação.",
+    "ano": "1998",
+    "link": "https://www.imdb.com/title/tt0120815/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZjhkMDM4MWItZTVjOC00ZDRhLThmYTAtM2I5NzBmNmNlMzI1XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_.jpg"
+  },
+  {
+    "titulo": "Parasita",
+    "sinopse": "A ganância e a discriminação de classe ameaçam o relacionamento simbiótico recém-formado entre a rica família Park e o pobre clã Kim.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt6751668/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg"
+  },
+  {
+    "titulo": "A Viagem de Chihiro",
+    "sinopse": "Durante a mudança de sua família para o subúrbio, uma menina de 10 anos vagueia por um mundo governado por deuses, bruxas e espíritos.",
+    "ano": "2001",
+    "link": "https://www.imdb.com/title/tt0245429/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjlmZmI5MDctNDE2YS00YWE0LWE5ZWItZDBhYWQ0NTcxNWRhXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+  },
+  {
+    "titulo": "À Espera de um Milagre",
+    "sinopse": "As vidas dos guardas do corredor da morte são afetadas por um de seus acusados: um homem negro acusado de assassinato de crianças, que tem um dom misterioso.",
+    "ano": "1999",
+    "link": "https://www.imdb.com/title/tt0120689/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_.jpg"
+  },
+  {
+    "titulo": "Gladiador",
+    "sinopse": "Um ex-general romano busca vingança contra o imperador corrupto que assassinou sua família e o mandou para a escravidão.",
+    "ano": "2000",
+    "link": "https://www.imdb.com/title/tt0172495/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMDliMmNhNDEtODUyOS00MjNlLTgxODEtN2U3NzIxMGVkZTA1L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "O Rei Leão",
+    "sinopse": "O filhote de leão e futuro rei Simba procura por sua identidade. Sua busca é dificultada por seu tio malvado, Scar.",
+    "ano": "1994",
+    "link": "https://www.imdb.com/title/tt0110357/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYTYxNGMyZTYtMjE3MS00MzNjLWFjNmYtMDk3N2FmM2JiM2M1XkEyXkFqcGdeQXVyNjY5NDU4NzI@._V1_.jpg"
+  },
+  {
+    "titulo": "De Volta para o Futuro",
+    "sinopse": "Marty McFly, um estudante de 17 anos, é acidentalmente enviado trinta anos no passado em uma máquina do tempo que viaja no tempo inventada por seu amigo.",
+    "ano": "1985",
+    "link": "https://www.imdb.com/title/tt0088763/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZmU0M2Y1OGUtZjIxNi00ZjBkLTg1MjgtOWIyNThiZWIwYjRiXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg"
+  },
+  {
+    "titulo": "Jurassic Park: O Parque dos Dinossauros",
+    "sinopse": "Um parque temático sofre uma grande falha de energia que permite que seus dinossauros clonados saiam à solta.",
+    "ano": "1993",
+    "link": "https://www.imdb.com/title/tt0107290/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_.jpg"
+  },
+  {
+    "titulo": "O Iluminado",
+    "sinopse": "Uma família vai para um hotel isolado para o inverno, onde uma presença sinistra influencia o pai à violência, enquanto seu filho psíquico vê presságios horríveis.",
+    "ano": "1980",
+    "link": "https://www.imdb.com/title/tt0081505/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZWFlYmY2MGEtZjVkYS00YzU4LTg0YjQtYzY1ZGE3NTA5NGQxXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg"
+  },
+  {
+    "titulo": "Alien: O Oitavo Passageiro",
+    "sinopse": "A tripulação de uma nave espacial comercial encontra uma forma de vida mortal depois de investigar uma transmissão desconhecida.",
+    "ano": "1979",
+    "link": "https://www.imdb.com/title/tt0078748/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOGQzZTBjMjQtOTVmMS00NGE5LWEyYmMtOGQ1ZGZjNmRkYjFhXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_.jpg"
+  },
+  {
+    "titulo": "O Exterminador do Futuro 2: O Julgamento Final",
+    "sinopse": "Um ciborgue, idêntico ao que falhou em matar Sarah Connor, deve agora proteger seu filho adolescente, John Connor, de um ciborgue mais avançado e poderoso.",
+    "ano": "1991",
+    "link": "https://www.imdb.com/title/tt0103064/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMGU2NzRmZjUtOGUxYS00ZjdjLWEwZWItY2NlM2JhNjkxNTFmXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "Cidade de Deus",
+    "sinopse": "Nas favelas do Rio, dois meninos que crescem no mesmo ambiente seguem caminhos muito diferentes: um se torna fotógrafo, o outro, traficante.",
+    "ano": "2002",
+    "link": "https://www.imdb.com/title/tt0317248/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOTMwYjc5ZmItYTFjZC00ZGQ3LTlkNTMtMjZiNTZlMWQzNzI5XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "Os Infiltrados",
+    "sinopse": "Uma investigação secreta em Boston sobre o maior chefe da máfia da Irlanda se torna uma caça para descobrir um informante dentro da polícia.",
+    "ano": "2006",
+    "link": "https://www.imdb.com/title/tt0407887/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_.jpg"
+  },
+  {
+    "titulo": "Whiplash: Em Busca da Perfeição",
+    "sinopse": "Um jovem e promissor baterista se matricula em um conservatório de música onde seus sonhos de grandeza são orientados por um instrutor implacável.",
+    "ano": "2014",
+    "link": "https://www.imdb.com/title/tt2582802/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOTA5NDZlZGUtMjAxOS00YTRkLTkwYmMtYWQ0NWEwZDZiNjEzXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+  },
+  {
+    "titulo": "Interestelar",
+    "sinopse": "Uma equipe de exploradores viaja através de um buraco de minhoca no espaço na tentativa de garantir a sobrevivência da humanidade.",
+    "ano": "2014",
+    "link": "https://www.imdb.com/title/tt0816692/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+  },
+  {
+    "titulo": "O Grande Truque",
+    "sinopse": "Depois que um trágico acidente, dois mágicos do século 19 se envolvem em uma batalha para criar a ilusão final, enquanto se sacrificam para superar um ao outro.",
+    "ano": "2006",
+    "link": "https://www.imdb.com/title/tt0482571/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjA4NDI0MTIxNF5BMl5BanBnXkFtZTYwNTM0MzY2._V1_.jpg"
+  },
+  {
+    "titulo": "Coringa",
+    "sinopse": "Em Gotham City, o comediante com problemas mentais Arthur Fleck é desconsiderado e maltratado pela sociedade. Ele então embarca em uma espiral de revolução e crime.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt7286456/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNGVjNWI4ZGUtNzE0MS00YTJmLWE0ZDctN2ZiYTk2YmI3NTYyXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg"
+  },
+  {
+    "titulo": "A Lista de Schindler",
+    "sinopse": "Na Polônia ocupada pelos alemães durante a Segunda Guerra Mundial, o industrial Oskar Schindler gradualmente se preocupa com sua força de trabalho judaica depois de testemunhar sua perseguição pelos nazistas.",
+    "ano": "1993",
+    "link": "https://www.imdb.com/title/tt0108052/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDE4OTMxMTctNmRhYy00NWE2LTg3YzItYTk3M2UwOTU5Njg4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "O Senhor dos Anéis: O Retorno do Rei",
+    "sinopse": "Gandalf e Aragorn lideram o Mundo dos Homens contra o exército de Sauron para desviar seu olhar de Frodo e Sam, que se aproximam da Montanha da Perdição com o Um Anel.",
+    "ano": "2003",
+    "link": "https://www.imdb.com/title/tt0167260/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzA5ZDNlZWMtM2NhNS00NDJjLTk4NDItYTRmY2EwMWZlMTY3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "O Senhor dos Anéis: As Duas Torres",
+    "sinopse": "Enquanto Frodo e Sam se aproximam de Mordor com a ajuda do astuto Gollum, a dividida sociedade luta contra o novo aliado de Sauron, Saruman, e suas hordas de Isengard.",
+    "ano": "2002",
+    "link": "https://www.imdb.com/title/tt0167261/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZGMxZTdjZmYtMmE2Ni00ZTdkLWI5NTgtNjlmMjBiNzU2MmI5XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "O Lobo de Wall Street",
+    "sinopse": "Baseado na história de Jordan Belfort, desde sua ascensão a um rico corretor da bolsa vivendo a vida alta até sua queda envolvendo crime, corrupção e o governo federal.",
+    "ano": "2013",
+    "link": "https://www.imdb.com/title/tt0993846/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_.jpg"
+  },
+  {
+    "titulo": "Mad Max: Estrada da Fúria",
+    "sinopse": "Em um deserto pós-apocalíptico, uma mulher se rebela contra um governante tirânico em busca de sua terra natal com a ajuda de um grupo de prisioneiras e um andarilho chamado Max.",
+    "ano": "2015",
+    "link": "https://www.imdb.com/title/tt1392190/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BN2EwM2I5OWMtMGQyMi00Zjg1LWJkNTctZTdjYTA4OGUwZjMyXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg"
+  },
+  {
+    "titulo": "Vingadores: Guerra Infinita",
+    "sinopse": "Os Vingadores e seus aliados devem estar dispostos a sacrificar tudo em uma tentativa de derrotar o poderoso Thanos antes que sua onda de devastação e ruína ponha um fim ao universo.",
+    "ano": "2018",
+    "link": "https://www.imdb.com/title/tt4154756/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg"
+  },
+  {
+    "titulo": "Vingadores: Ultimato",
+    "sinopse": "Após os eventos devastadores de 'Guerra Infinita', o universo está em ruínas. Com a ajuda dos aliados restantes, os Vingadores se reúnem mais uma vez para reverter as ações de Thanos e restaurar o equilíbrio.",
+    "ano": "2019",
+    "link": "https://www.imdb.com/title/tt4154796/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "Homem-Aranha: No Aranhaverso",
+    "sinopse": "O adolescente Miles Morales se torna o Homem-Aranha de sua realidade, cruzando seu caminho com cinco contrapartes de outras dimensões para parar uma ameaça para todas as realidades.",
+    "ano": "2018",
+    "link": "https://www.imdb.com/title/tt4633694/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_.jpg"
+  },
+  {
+    "titulo": "Psicose",
+    "sinopse": "Uma secretária de Phoenix desvia quarenta mil dólares do cliente de seu empregador, foge e se hospeda em um motel remoto administrado por um jovem sob o domínio de sua mãe.",
+    "ano": "1960",
+    "link": "https://www.imdb.com/title/tt0054215/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNTQwNDM1YzItNDAxZC00NWY2LTk0M2UtNDIwNWI5OGUyNWUxXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_.jpg"
+  },
+  {
+    "titulo": "Laranja Mecânica",
+    "sinopse": "No futuro, um líder de gangue sádico é preso e se voluntaria para uma experiência de aversão à conduta, mas não sai como planejado.",
+    "ano": "1971",
+    "link": "https://www.imdb.com/title/tt0066921/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0NzAxMDE@._V1_.jpg"
+  },
+  {
+    "titulo": "Blade Runner: O Caçador de Androides",
+    "sinopse": "Um blade runner deve perseguir e exterminar quatro replicantes que roubaram uma nave no espaço e retornaram à Terra para encontrar seu criador.",
+    "ano": "1982",
+    "link": "https://www.imdb.com/title/tt0083658/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzQzMzJhZTEtOWM4NS00MTdhLTg0YjgtMjM4MDRkZjUwZDBlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "Blade Runner 2049",
+    "sinopse": "A descoberta de um jovem blade runner de um segredo há muito enterrado o leva a rastrear um ex-blade runner que está desaparecido há 30 anos.",
+    "ano": "2017",
+    "link": "https://www.imdb.com/title/tt1856101/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg"
+  },
+  {
+    "titulo": "Duna",
+    "sinopse": "A jornada de um herói mítico e emocionalmente carregado, que conta a história de Paul Atreides, um jovem brilhante e talentoso nascido com um grande destino além de sua compreensão.",
+    "ano": "2021",
+    "link": "https://www.imdb.com/title/tt1160419/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BN2FjNmEyNWMtYzM0ZS00NjIyLTg5YzYtYThlMGVjNzE1OGViXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_.jpg"
+  },
+  {
+    "titulo": "A Chegada",
+    "sinopse": "Uma linguista trabalha com os militares para se comunicar com formas de vida alienígenas depois que doze naves espaciais misteriosas aparecem em todo o mundo.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt2543164/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_.jpg"
+  },
+  {
+    "titulo": "O Grande Hotel Budapeste",
+    "sinopse": "As aventuras de Gustave H, um lendário concierge em um famoso hotel da república fictícia de Zubrowka entre a primeira e a segunda guerras mundiais, e Zero Moustafa, o lobby boy que se torna seu amigo mais confiável.",
+    "ano": "2014",
+    "link": "https://www.imdb.com/title/tt2278388/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_.jpg"
+  },
+  {
+    "titulo": "La La Land: Cantando Estações",
+    "sinopse": "Enquanto navegam em suas carreiras em Los Angeles, um pianista e uma atriz se apaixonam enquanto tentam conciliar suas aspirações para o futuro.",
+    "ano": "2016",
+    "link": "https://www.imdb.com/title/tt3783958/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMzUzNDM2NzM2MV5BMl5BanBnXkFtZTgwNTM3NTg4OTE@._V1_.jpg"
+  },
+  {
+    "titulo": "Brilho Eterno de uma Mente sem Lembranças",
+    "sinopse": "Quando seu relacionamento azeda, um casal passa por um procedimento médico para apagar um ao outro de suas memórias.",
+    "ano": "2004",
+    "link": "https://www.imdb.com/title/tt0338013/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwNTEwOTMyMw@@._V1_.jpg"
+  },
+  {
+    "titulo": "O Pianista",
+    "sinopse": "Um músico judeu polonês luta para sobreviver à destruição do gueto de Varsóvia na Segunda Guerra Mundial.",
+    "ano": "2002",
+    "link": "https://www.imdb.com/title/tt0253474/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BOWRiZDIxZjktMTA1NC00MDQ2LWEzMjUtMTliZmY3NjQ3ODJiXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_.jpg"
+  },
+  {
+    "titulo": "A Vida é Bela",
+    "sinopse": "Quando um livreiro judeu de mente aberta e seu filho se tornam vítimas do Holocausto, ele usa uma mistura perfeita de vontade, humor e imaginação para proteger seu filho dos perigos de um campo de concentração.",
+    "ano": "1997",
+    "link": "https://www.imdb.com/title/tt0118799/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BYmJmM2Q4NmMtYThmNC00ZjRlLWEyZmItZTIwOTBlZDQ3NTQ1XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg"
+  },
+  {
+    "titulo": "O Fabuloso Destino de Amélie Poulain",
+    "sinopse": "Amélie é uma garçonete inocente e ingênua em Paris com seu próprio senso de justiça. Ela decide ajudar as pessoas ao seu redor e, ao longo do caminho, descobre o amor.",
+    "ano": "2001",
+    "link": "https://www.imdb.com/title/tt0211915/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDg4NjM1YjMtYmNhZC00MjM0LWFiZmYtNGY1YjA3MzZmODc5XkEyXkFqcGdeQXVyNDk3NzU2MTQ@._V1_.jpg"
+  },
+  {
+    "titulo": "Toy Story",
+    "sinopse": "Um boneco caubói se sente profundamente ameaçado e com ciúmes quando um novo boneco de astronauta o substitui como o brinquedo principal no quarto de um menino.",
+    "ano": "1995",
+    "link": "https://www.imdb.com/title/tt0114709/",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMDU2ZWJlMjktMTRhMy00ZTA5LWEzNDgtYmNmZTEwZTViZWJkXkEyXkFqcGdeQXVyNDQ2OTk4MzI@._V1_.jpg"
+  }
+]
